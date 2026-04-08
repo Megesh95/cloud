@@ -1,0 +1,196 @@
+#header {
+    display: flex;
+    flex-direction: column;
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+    padding-top: 1%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+#topheader {
+    display: flex;
+    font-size: 11px;
+    justify-content: space-between;
+}
+
+#topheader2 {
+    display: flex;
+}
+
+#middleheader {
+    padding-top: 2%;
+    padding-bottom: 1%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#middleleftheader {
+    justify-content: space-evenly;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    display: flex;
+    align-items: center;
+}
+
+#headerlogo{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#phonenumber {
+    font-weight: 700
+}
+
+#searchbar {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    position: relative;
+}
+
+#searchbar > input {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+#middlerightheader {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    font-size: 13px;
+    justify-content: space-evenly;
+    display: flex;
+    align-items: center;
+}
+
+.mrhbutton:hover{
+    cursor: pointer;
+}
+
+.toplink {
+    display: flex;
+}
+
+.toplinktext {
+    margin-left: 7px;
+    margin-right: 7px;
+}
+
+
+.sort-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.sort-label {
+  font-weight: bold;
+  color: #2ca5a5;
+  margin-right: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.sort-dropdown {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#navigator>button:hover {
+    border-bottom: 2px solid rgba(0,0,80,1);
+    cursor: pointer;
+}
+
+.suggestion-box {
+  position: absolute;
+  top: 110%; 
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 9999;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  border-radius: 4px;
+  padding: 0.5rem 0;
+}
+
+.suggestion-section {
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.suggestion-heading {
+  font-weight: bold;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.suggestion-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.suggestion-item:hover {
+  background-color: #f4f4f4;
+}
+
+.suggestion-product-item {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.suggestion-product-item:hover {
+  background-color: #f9f9f9;
+}
+
+.suggestion-product-image {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin-right: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.suggestion-product-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.product-price {
+  font-size: 13px;
+  color: #007bff;
+  font-weight: bold;
+  font-weight: 600;
+}
+
+#navleft>button:hover{
+    cursor: pointer;
+    border-bottom: 3px solid rgba(100,100,180,1)
+}
